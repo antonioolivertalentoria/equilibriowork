@@ -5,7 +5,7 @@ import { useState } from 'react';
 const navItems = [
   {
     label: 'Normativa',
-    href: '/nom-035/obligaciones-patronales/',
+    href: '/nom-035/',
     sub: [
       { label: 'Obligaciones del Patrón', href: '/nom-035/obligaciones-patronales/' },
       { label: 'Guías de Referencia', href: '/nom-035/guias-referencia-oficiales/' },
@@ -16,7 +16,7 @@ const navItems = [
   },
   {
     label: 'Factores de Riesgo',
-    href: '/factores-riesgo/carga-de-trabajo/',
+    href: '/factores-riesgo/',
     sub: [
       { label: 'Carga de Trabajo', href: '/factores-riesgo/carga-de-trabajo/' },
       { label: 'Falta de Control', href: '/factores-riesgo/falta-de-control/' },
@@ -27,7 +27,7 @@ const navItems = [
   },
   {
     label: 'Entorno Favorable',
-    href: '/entorno-favorable/sentido-de-pertenencia/',
+    href: '/entorno-favorable/',
     sub: [
       { label: 'Sentido de Pertenencia', href: '/entorno-favorable/sentido-de-pertenencia/' },
       { label: 'Reconocimiento', href: '/entorno-favorable/reconocimiento-al-desempeno/' },
@@ -38,7 +38,7 @@ const navItems = [
   },
   {
     label: 'Salud Mental',
-    href: '/salud-mental/estres-laboral-cronico/',
+    href: '/salud-mental/',
     sub: [
       { label: 'Estrés Crónico', href: '/salud-mental/estres-laboral-cronico/' },
       { label: 'Burnout', href: '/salud-mental/burnout-sindrome-agotamiento/' },
