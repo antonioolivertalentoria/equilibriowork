@@ -54,18 +54,20 @@ export async function generateStaticParams() {
 }
 
 export async function generateMetadata({ params }) {
-  const post = posts[params.slug];
+  const { slug } = await params;
+  const post = posts[slug];
   if (!post) return {};
   return {
-    title: `${post.title} | EquilibrioWork`,
+    title: post.title,
     description: post.description,
-    alternates: { canonical: `/blog/${params.slug}/` },
-    openGraph: { title: post.title, description: post.description, url: `https://equilibriowork.net/blog/${params.slug}/` },
+    alternates: { canonical: `/blog/${slug}/` },
+    openGraph: { title: post.title, description: post.description, url: `https://equilibriowork.net/blog/${slug}/` },
   };
 }
 
-export default function BlogPost({ params }) {
-  const post = posts[params.slug];
+export default async function BlogPost({ params }) {
+  const { slug } = await params;
+  const post = posts[slug];
   if (!post) notFound();
 
   const jsonLd = {
@@ -77,7 +79,7 @@ export default function BlogPost({ params }) {
     dateModified: post.date,
     author: { '@type': 'Organization', name: 'EquilibrioWork' },
     publisher: { '@type': 'Organization', name: 'EquilibrioWork', url: 'https://equilibriowork.net' },
-    mainEntityOfPage: `https://equilibriowork.net/blog/${params.slug}/`,
+    mainEntityOfPage: `https://equilibriowork.net/blog/${slug}/`,
   };
 
   return (
