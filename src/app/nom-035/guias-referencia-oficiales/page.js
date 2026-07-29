@@ -4,9 +4,10 @@ import ExpertCallout from '@/components/ExpertCallout';
 import GuiaSelector from '@/components/tools/GuiaSelector';
 
 export const metadata = {
-  title: 'Guías de Referencia I, II y III de la NOM-035 | EquilibrioWork',
+  title: 'Guías de Referencia I, II y III de la NOM-035',
   description: 'Análisis metodológico de las Guías de Referencia NOM-035: para qué sirve cada una, cómo se aplican, cómo se interpretan los resultados y qué hacer con los niveles de riesgo detectados.',
   alternates: { canonical: '/nom-035/guias-referencia-oficiales/' },
+  openGraph: { url: '/nom-035/guias-referencia-oficiales/' },
 };
 
 const relatedLinks = [
@@ -21,7 +22,7 @@ export default function GuiasPage() {
   return (
     <PillarTemplate
       category="NOM-035-STPS"
-      categoryLink="/nom-035/obligaciones-patronales/"
+      categoryLink="/nom-035/"
       title="Guías de Referencia I, II y III de la NOM-035: Análisis Metodológico"
       introduction="Las Guías de Referencia no son simples encuestas de satisfacción laboral. Son instrumentos de diagnóstico psicométrico validados por la STPS que convierten percepciones subjetivas en datos estadísticos accionables para la toma de decisiones organizacionales."
       tools={<GuiaSelector />}

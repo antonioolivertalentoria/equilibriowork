@@ -5,6 +5,7 @@ export const metadata = {
   description:
     'Portal de referencia técnica sobre la NOM-035-STPS-2018. Guías, herramientas de diagnóstico y análisis expertos sobre bienestar organizacional y riesgos psicosociales en México.',
   alternates: { canonical: '/' },
+  openGraph: { url: '/' },
 };
 
 const faqJsonLd = {

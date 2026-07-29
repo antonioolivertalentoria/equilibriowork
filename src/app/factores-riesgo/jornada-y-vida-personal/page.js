@@ -4,9 +4,10 @@ import ExpertCallout from '@/components/ExpertCallout';
 import JornadaCalc from '@/components/tools/JornadaCalc';
 
 export const metadata = {
-  title: 'Jornada Laboral y Equilibrio Vida-Trabajo en México | EquilibrioWork',
+  title: 'Jornada Laboral y Equilibrio Vida-Trabajo en México',
   description: 'Análisis de la jornada excesiva como factor de riesgo psicosocial según la NOM-035: límites legales LFT, interferencia familia-trabajo, horas extra y estrategias de equilibrio.',
   alternates: { canonical: '/factores-riesgo/jornada-y-vida-personal/' },
+  openGraph: { url: '/factores-riesgo/jornada-y-vida-personal/' },
 };
 
 const relatedLinks = [
@@ -21,7 +22,7 @@ export default function JornadaPage() {
   return (
     <PillarTemplate
       category="Factores de Riesgo"
-      categoryLink="/factores-riesgo/carga-de-trabajo/"
+      categoryLink="/factores-riesgo/"
       title="Jornada Laboral y Equilibrio Vida-Trabajo en México"
       introduction="México es uno de los países con mayor número de horas trabajadas por año en la OCDE. La NOM-035 reconoce que la jornada excesiva y la interferencia entre el trabajo y la vida personal son factores de riesgo psicosocial que el patrón debe evaluar, controlar y reducir activamente."
       tools={<JornadaCalc />}

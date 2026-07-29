@@ -4,9 +4,10 @@ import ExpertCallout from '@/components/ExpertCallout';
 import InspeccionCheck from '@/components/tools/InspeccionCheck';
 
 export const metadata = {
-  title: 'Inspecciones STPS sobre NOM-035: Protocolo y Evidencias | EquilibrioWork',
+  title: 'Inspecciones STPS sobre NOM-035: Protocolo y Evidencias',
   description: 'Guía técnica para preparar su empresa ante una inspección de la STPS por NOM-035: fases de la visita, documentos requeridos, entrevistas al personal y plazos de desahogo.',
   alternates: { canonical: '/nom-035/inspecciones-stps-protocolo/' },
+  openGraph: { url: '/nom-035/inspecciones-stps-protocolo/' },
 };
 
 const relatedLinks = [
@@ -21,7 +22,7 @@ export default function InspeccionPage() {
   return (
     <PillarTemplate
       category="NOM-035-STPS"
-      categoryLink="/nom-035/obligaciones-patronales/"
+      categoryLink="/nom-035/"
       title="Inspecciones de la STPS sobre NOM-035: Protocolo y Gestión de Evidencias"
       introduction="Una visita de inspección de la STPS en materia de NOM-035 no verifica solo que los documentos existan — verifica que todo el proceso preventivo sea real, coherente y conocido por los propios trabajadores. Estar preparado requiere mucho más que una carpeta bien organizada."
       tools={<InspeccionCheck />}

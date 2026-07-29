@@ -1,9 +1,10 @@
 import Link from 'next/link';
 
 export const metadata = {
-  title: '8 Herramientas Gratuitas sobre NOM-035 en México | EquilibrioWork',
+  title: '8 Herramientas Gratuitas sobre NOM-035 en México',
   description: 'Calculadoras, evaluadores y autoevaluaciones gratuitas sobre la NOM-035-STPS-2018. Diagnostique factores de riesgo, verifique cumplimiento y planifique intervenciones psicosociales.',
   alternates: { canonical: '/herramientas/' },
+  openGraph: { url: '/herramientas/' },
 };
 
 const tools = [

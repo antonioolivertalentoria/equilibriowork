@@ -3,9 +3,10 @@ import PillarTemplate from '@/components/PillarTemplate';
 import ExpertCallout from '@/components/ExpertCallout';
 
 export const metadata = {
-  title: 'Ansiedad Laboral y su Impacto en la Productividad en México | EquilibrioWork',
+  title: 'Ansiedad Laboral y su Impacto en la Productividad en México',
   description: 'Análisis de la ansiedad laboral como consecuencia de los factores de riesgo psicosocial: manifestaciones, impacto organizacional, detección y obligaciones del patrón bajo la NOM-035.',
   alternates: { canonical: '/salud-mental/ansiedad-laboral/' },
+  openGraph: { url: '/salud-mental/ansiedad-laboral/' },
 };
 
 const relatedLinks = [
@@ -20,7 +21,7 @@ export default function AnsiedadPage() {
   return (
     <PillarTemplate
       category="Salud Mental"
-      categoryLink="/salud-mental/estres-laboral-cronico/"
+      categoryLink="/salud-mental/"
       title="Ansiedad Laboral y su Impacto en la Productividad Organizacional"
       introduction="La ansiedad laboral es una de las consecuencias más frecuentes y costosas de los factores de riesgo psicosocial no gestionados. Se diferencia del estrés en que no requiere un estímulo amenazante presente: es la anticipación de amenazas futuras, reales o imaginadas, que el trabajador percibe en su entorno organizacional."
       relatedLinks={relatedLinks}

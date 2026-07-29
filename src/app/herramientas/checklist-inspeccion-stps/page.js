@@ -3,9 +3,10 @@ import ExpertCallout from '@/components/ExpertCallout';
 import InspeccionCheck from '@/components/tools/InspeccionCheck';
 
 export const metadata = {
-  title: 'Checklist de Inspección STPS para NOM-035 | EquilibrioWork',
+  title: 'Checklist de Inspección STPS para NOM-035',
   description: 'Evalúe en tiempo real el nivel de cumplimiento documental de su empresa ante una inspección de la STPS. Herramienta gratuita con los 10 requisitos críticos de la NOM-035.',
   alternates: { canonical: '/herramientas/checklist-inspeccion-stps/' },
+  openGraph: { url: '/herramientas/checklist-inspeccion-stps/' },
 };
 
 export default function ChecklistPage() {

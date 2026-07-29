@@ -1,5 +1,8 @@
 export const metadata = {
-  title: "Aviso de Privacidad | MFRP MX",
+  title: 'Aviso de Privacidad',
+  description: 'Aviso de privacidad de EquilibrioWork: tratamiento de datos personales, finalidad informativa del portal y derechos ARCO conforme a la Ley Federal de Protección de Datos Personales.',
+  alternates: { canonical: '/legal/aviso-privacidad/' },
+  openGraph: { url: 'https://equilibriowork.net/legal/aviso-privacidad/' },
 };
 
 export default function PrivacidadPage() {

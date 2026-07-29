@@ -3,9 +3,10 @@ import PillarTemplate from '@/components/PillarTemplate';
 import ExpertCallout from '@/components/ExpertCallout';
 
 export const metadata = {
-  title: 'Claridad de Funciones y Prevención del Estrés por Ambigüedad de Rol | EquilibrioWork',
+  title: 'Claridad de Funciones y Prevención del Estrés por Ambigüedad de Rol',
   description: 'La definición clara de responsabilidades como factor protector del entorno organizacional favorable en la NOM-035. Cómo la ambigüedad de rol genera estrés y cómo prevenirla.',
   alternates: { canonical: '/entorno-favorable/definicion-de-responsabilidades/' },
+  openGraph: { url: '/entorno-favorable/definicion-de-responsabilidades/' },
 };
 
 const relatedLinks = [
@@ -20,7 +21,7 @@ export default function ResponsabilidadesPage() {
   return (
     <PillarTemplate
       category="Entorno Favorable"
-      categoryLink="/entorno-favorable/sentido-de-pertenencia/"
+      categoryLink="/entorno-favorable/"
       title="Claridad de Funciones y Prevención del Estrés por Ambigüedad de Rol"
       introduction="La ambigüedad de rol ocurre cuando el trabajador no tiene claridad sobre qué se espera de él, qué autoridad tiene, o cómo su trabajo encaja en los objetivos del equipo. La NOM-035 la reconoce como un factor de riesgo psicosocial que genera tensión constante y deteriora el desempeño."
       relatedLinks={relatedLinks}

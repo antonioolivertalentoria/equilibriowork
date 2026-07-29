@@ -4,9 +4,10 @@ import ExpertCallout from '@/components/ExpertCallout';
 import LiderazgoTest from '@/components/tools/LiderazgoTest';
 
 export const metadata = {
-  title: 'Liderazgo Negativo y Relaciones Laborales como Factor de Riesgo NOM-035 | EquilibrioWork',
+  title: 'Liderazgo Negativo y Relaciones Laborales como Factor de Riesgo NOM-035',
   description: 'Análisis del impacto del liderazgo negativo, la ambigüedad de rol y las relaciones interpersonales disfuncionales en el estrés laboral según la NOM-035-STPS-2018.',
   alternates: { canonical: '/factores-riesgo/liderazgo-y-relaciones/' },
+  openGraph: { url: '/factores-riesgo/liderazgo-y-relaciones/' },
 };
 
 const relatedLinks = [
@@ -21,7 +22,7 @@ export default function LiderazgoPage() {
   return (
     <PillarTemplate
       category="Factores de Riesgo"
-      categoryLink="/factores-riesgo/carga-de-trabajo/"
+      categoryLink="/factores-riesgo/"
       title="Liderazgo Negativo y Relaciones Laborales Tóxicas como Factores de Riesgo"
       introduction="El líder inmediato es el factor individual con mayor impacto sobre la experiencia psicosocial del trabajador. Un liderazgo deficiente no es un problema de 'personalidad': es una condición de riesgo que la NOM-035 obliga a identificar, medir y corregir con el mismo rigor que cualquier otro peligro en el lugar de trabajo."
       tools={<LiderazgoTest />}

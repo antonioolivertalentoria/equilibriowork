@@ -4,11 +4,11 @@ import ExpertCallout from '@/components/ExpertCallout';
 import GuiaSelector from '@/components/tools/GuiaSelector';
 
 export const metadata = {
-  title: 'Obligaciones del Patrón ante la NOM-035-STPS-2018 | EquilibrioWork',
+  title: 'Obligaciones del Patrón ante la NOM-035-STPS-2018',
   description:
     'Análisis exhaustivo de las obligaciones legales del patrón según la NOM-035-STPS-2018 en México: niveles por número de trabajadores, difusión, evidencias y plazos para evitar multas de la STPS.',
   alternates: { canonical: '/nom-035/obligaciones-patronales/' },
-  openGraph: { title: 'Obligaciones del Patrón en la NOM-035 | EquilibrioWork', url: 'https://equilibriowork.net/nom-035/obligaciones-patronales/' },
+  openGraph: { title: 'Obligaciones del Patrón en la NOM-035', url: 'https://equilibriowork.net/nom-035/obligaciones-patronales/' },
 };
 
 const jsonLd = {
@@ -35,7 +35,7 @@ export default function ObligacionesPage() {
   return (
     <PillarTemplate
       category="NOM-035-STPS"
-      categoryLink="/nom-035/obligaciones-patronales/"
+      categoryLink="/nom-035/"
       title="Obligaciones del Patrón ante la NOM-035-STPS-2018"
       introduction="La NOM-035-STPS-2018 establece responsabilidades jurídicas vinculantes para todos los patrones en México. Conocer estas obligaciones en detalle es el primer paso para proteger a su organización de sanciones y, más importante, para salvaguardar la salud mental de su equipo."
       tools={<GuiaSelector />}

@@ -3,9 +3,10 @@ import PillarTemplate from '@/components/PillarTemplate';
 import ExpertCallout from '@/components/ExpertCallout';
 
 export const metadata = {
-  title: 'Violencia Laboral: Protocolos de Prevención y Denuncia NOM-035 | EquilibrioWork',
+  title: 'Violencia Laboral: Protocolos de Prevención y Denuncia NOM-035',
   description: 'Definición, tipos y protocolos de prevención de violencia laboral según la NOM-035-STPS-2018. Mecanismos de denuncia, obligaciones del patrón y procedimientos de atención.',
   alternates: { canonical: '/factores-riesgo/violencia-laboral-protocolos/' },
+  openGraph: { url: '/factores-riesgo/violencia-laboral-protocolos/' },
 };
 
 const relatedLinks = [
@@ -20,7 +21,7 @@ export default function ViolenciaPage() {
   return (
     <PillarTemplate
       category="Factores de Riesgo"
-      categoryLink="/factores-riesgo/carga-de-trabajo/"
+      categoryLink="/factores-riesgo/"
       title="Violencia Laboral: Protocolos de Prevención y Denuncia"
       introduction="La violencia laboral es uno de los factores de riesgo con consecuencias más graves para la salud mental de los trabajadores y para la estabilidad jurídica del patrón. La NOM-035 establece obligaciones específicas de prevención, atención y documentación que van más allá de una simple política de tolerancia cero."
       relatedLinks={relatedLinks}

@@ -3,9 +3,10 @@ import ExpertCallout from '@/components/ExpertCallout';
 import GuiaSelector from '@/components/tools/GuiaSelector';
 
 export const metadata = {
-  title: 'Selector: ¿Qué Guía de Referencia NOM-035 me Aplica? | EquilibrioWork',
+  title: 'Selector: ¿Qué Guía de Referencia NOM-035 me Aplica?',
   description: 'Determine en segundos qué Guía de Referencia NOM-035 debe aplicar su empresa según el número de trabajadores en cada centro de trabajo.',
   alternates: { canonical: '/herramientas/selector-guia-referencia/' },
+  openGraph: { url: '/herramientas/selector-guia-referencia/' },
 };
 
 export default function GuiaSelectorPage() {

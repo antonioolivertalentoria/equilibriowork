@@ -4,9 +4,10 @@ import ExpertCallout from '@/components/ExpertCallout';
 import CargaEvaluator from '@/components/tools/CargaEvaluator';
 
 export const metadata = {
-  title: 'Carga de Trabajo como Factor de Riesgo Psicosocial | EquilibrioWork',
+  title: 'Carga de Trabajo como Factor de Riesgo Psicosocial',
   description: 'Análisis técnico de la carga de trabajo bajo la NOM-035: tipos (cuantitativa, mental, emocional), impacto fisiológico, evaluación y estrategias de intervención para empresas en México.',
   alternates: { canonical: '/factores-riesgo/carga-de-trabajo/' },
+  openGraph: { url: '/factores-riesgo/carga-de-trabajo/' },
 };
 
 const relatedLinks = [
@@ -21,7 +22,7 @@ export default function CargaPage() {
   return (
     <PillarTemplate
       category="Factores de Riesgo"
-      categoryLink="/factores-riesgo/carga-de-trabajo/"
+      categoryLink="/factores-riesgo/"
       title="Carga de Trabajo como Factor de Riesgo Psicosocial"
       introduction="La carga de trabajo es el predictor más poderoso del estrés laboral crónico en México. La NOM-035 la reconoce como uno de los cinco dominios críticos de evaluación porque, cuando se desequilibra, desencadena una cascada de consecuencias que afectan tanto la salud del trabajador como los resultados del negocio."
       tools={<CargaEvaluator />}

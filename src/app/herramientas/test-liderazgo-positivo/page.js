@@ -3,9 +3,10 @@ import ExpertCallout from '@/components/ExpertCallout';
 import LiderazgoTest from '@/components/tools/LiderazgoTest';
 
 export const metadata = {
-  title: 'Test de Autoevaluación de Liderazgo Positivo NOM-035 | EquilibrioWork',
+  title: 'Test de Autoevaluación de Liderazgo Positivo NOM-035',
   description: 'Evalúe su estilo de liderazgo en 5 dimensiones críticas para la NOM-035. Identifique áreas de mejora para construir un entorno organizacional más saludable y productivo.',
   alternates: { canonical: '/herramientas/test-liderazgo-positivo/' },
+  openGraph: { url: '/herramientas/test-liderazgo-positivo/' },
 };
 
 export default function LiderazgoTestPage() {

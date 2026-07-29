@@ -3,9 +3,10 @@ import PillarTemplate from '@/components/PillarTemplate';
 import ExpertCallout from '@/components/ExpertCallout';
 
 export const metadata = {
-  title: 'Falta de Control sobre el Trabajo y Estrés Laboral | EquilibrioWork',
+  title: 'Falta de Control sobre el Trabajo y Estrés Laboral',
   description: 'Cómo la falta de autonomía y control sobre el trabajo genera estrés psicosocial según la NOM-035. Estrategias para incrementar la autonomía y reducir el riesgo laboral.',
   alternates: { canonical: '/factores-riesgo/falta-de-control/' },
+  openGraph: { url: '/factores-riesgo/falta-de-control/' },
 };
 
 const relatedLinks = [
@@ -20,7 +21,7 @@ export default function FaltaControlPage() {
   return (
     <PillarTemplate
       category="Factores de Riesgo"
-      categoryLink="/factores-riesgo/carga-de-trabajo/"
+      categoryLink="/factores-riesgo/"
       title="Falta de Control sobre el Trabajo: Autonomía y Estrés Laboral"
       introduction="Cuando un trabajador no tiene influencia sobre cómo, cuándo o con qué métodos realiza su trabajo, experimenta una pérdida de control que la psicología organizacional identifica como uno de los factores de riesgo más potentes. La NOM-035 obliga a las empresas a evaluar y corregir esta condición."
       relatedLinks={relatedLinks}

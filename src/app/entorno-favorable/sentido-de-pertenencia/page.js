@@ -3,9 +3,10 @@ import PillarTemplate from '@/components/PillarTemplate';
 import ExpertCallout from '@/components/ExpertCallout';
 
 export const metadata = {
-  title: 'Sentido de Pertenencia en el Entorno Organizacional Favorable | EquilibrioWork',
+  title: 'Sentido de Pertenencia en el Entorno Organizacional Favorable',
   description: 'Por qué el sentido de pertenencia es un factor protector clave en la NOM-035 y cómo desarrollarlo en la organización para reducir el riesgo psicosocial y la rotación de personal.',
   alternates: { canonical: '/entorno-favorable/sentido-de-pertenencia/' },
+  openGraph: { url: '/entorno-favorable/sentido-de-pertenencia/' },
 };
 
 const relatedLinks = [
@@ -20,7 +21,7 @@ export default function PertenenciaPage() {
   return (
     <PillarTemplate
       category="Entorno Favorable"
-      categoryLink="/entorno-favorable/sentido-de-pertenencia/"
+      categoryLink="/entorno-favorable/"
       title="Sentido de Pertenencia en el Entorno Organizacional Favorable"
       introduction="El sentido de pertenencia es la percepción del trabajador de ser parte significativa de la organización: de que su presencia importa, que sus contribuciones son valoradas y que los objetivos de la empresa se alinean con los suyos. La NOM-035 lo reconoce como un factor protector que amortigua el impacto de los riesgos psicosociales."
       relatedLinks={relatedLinks}
