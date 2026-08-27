@@ -1,6 +1,9 @@
 import "./globals.css";
+import Script from "next/script";
 import Header from "@/components/Header";
 import Footer from "@/components/Footer";
+
+const GA_ID = 'G-E7R47DWH21';
 
 export const metadata = {
   title: {
@@ -11,6 +14,7 @@ export const metadata = {
     'Portal de referencia técnica sobre la NOM-035-STPS-2018, bienestar organizacional y prevención de riesgos psicosociales en México. Guías, herramientas y análisis expertos para áreas de Recursos Humanos.',
   metadataBase: new URL('https://equilibriowork.net'),
   alternates: { canonical: '/' },
+  verification: { google: 'uvGqcMyNq6O5cpyciV7t6p8NiloX_XwO-R4ZpB9NrXE' },
   keywords: [
     'NOM-035', 'NOM-035-STPS-2018', 'bienestar laboral México',
     'riesgos psicosociales', 'factores de riesgo psicosocial',
@@ -82,6 +86,13 @@ export default function RootLayout({ children }) {
         />
       </head>
       <body>
+        <Script src={`https://www.googletagmanager.com/gtag/js?id=${GA_ID}`} strategy="afterInteractive" />
+        <Script id="ga4-init" strategy="afterInteractive">
+          {`window.dataLayer = window.dataLayer || [];
+function gtag(){dataLayer.push(arguments);}
+gtag('js', new Date());
+gtag('config', '${GA_ID}');`}
+        </Script>
         <Header />
         <main>{children}</main>
         <Footer />
