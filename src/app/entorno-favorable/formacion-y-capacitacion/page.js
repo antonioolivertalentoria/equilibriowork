@@ -3,9 +3,10 @@ import PillarTemplate from '@/components/PillarTemplate';
 import ExpertCallout from '@/components/ExpertCallout';
 
 export const metadata = {
-  title: 'Capacitación y Formación como Factor Protector NOM-035 | EquilibrioWork',
+  title: 'Capacitación y Formación como Factor Protector NOM-035',
   description: 'Por qué la formación y capacitación son componentes del Entorno Organizacional Favorable en la NOM-035. Cómo un trabajador que aprende es un trabajador más sano y más comprometido.',
   alternates: { canonical: '/entorno-favorable/formacion-y-capacitacion/' },
+  openGraph: { url: '/entorno-favorable/formacion-y-capacitacion/' },
 };
 
 const relatedLinks = [
@@ -20,7 +21,7 @@ export default function FormacionPage() {
   return (
     <PillarTemplate
       category="Entorno Favorable"
-      categoryLink="/entorno-favorable/sentido-de-pertenencia/"
+      categoryLink="/entorno-favorable/"
       title="Capacitación y Formación como Factor Protector en la NOM-035"
       introduction="La percepción del trabajador sobre sus oportunidades de desarrollo y formación profesional es un componente clave del Entorno Organizacional Favorable. Un colaborador que aprende, crece y se siente competente es un colaborador más resistente al estrés y más comprometido con la organización."
       relatedLinks={relatedLinks}

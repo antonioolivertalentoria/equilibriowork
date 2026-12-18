@@ -3,9 +3,10 @@ import PillarTemplate from '@/components/PillarTemplate';
 import ExpertCallout from '@/components/ExpertCallout';
 
 export const metadata = {
-  title: 'Reconocimiento al Desempeño para Retener Talento | EquilibrioWork',
+  title: 'Reconocimiento al Desempeño para Retener Talento',
   description: 'Cómo el reconocimiento al desempeño fortalece el entorno organizacional favorable según la NOM-035, reduce el estrés laboral y mejora la retención del talento clave en México.',
   alternates: { canonical: '/entorno-favorable/reconocimiento-al-desempeno/' },
+  openGraph: { url: '/entorno-favorable/reconocimiento-al-desempeno/' },
 };
 
 const relatedLinks = [
@@ -20,7 +21,7 @@ export default function ReconocimientoPage() {
   return (
     <PillarTemplate
       category="Entorno Favorable"
-      categoryLink="/entorno-favorable/sentido-de-pertenencia/"
+      categoryLink="/entorno-favorable/"
       title="Reconocimiento al Desempeño: Cómo Retener Talento y Reducir el Estrés"
       introduction="El reconocimiento al desempeño es uno de los componentes del Entorno Organizacional Favorable que más impacto tiene sobre la motivación, la salud mental y la permanencia de los colaboradores. La NOM-035 lo evalúa explícitamente porque su ausencia es un predictor directo del agotamiento profesional."
       relatedLinks={relatedLinks}

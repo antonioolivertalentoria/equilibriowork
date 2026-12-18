@@ -3,9 +3,10 @@ import PillarTemplate from '@/components/PillarTemplate';
 import ExpertCallout from '@/components/ExpertCallout';
 
 export const metadata = {
-  title: 'Comunicación Organizacional y Participación Activa en la NOM-035 | EquilibrioWork',
+  title: 'Comunicación Organizacional y Participación Activa en la NOM-035',
   description: 'Cómo los canales de comunicación efectivos y la participación de los trabajadores constituyen el entorno organizacional favorable según la NOM-035-STPS-2018.',
   alternates: { canonical: '/entorno-favorable/participacion-y-comunicacion/' },
+  openGraph: { url: '/entorno-favorable/participacion-y-comunicacion/' },
 };
 
 const relatedLinks = [
@@ -20,7 +21,7 @@ export default function ParticipacionPage() {
   return (
     <PillarTemplate
       category="Entorno Favorable"
-      categoryLink="/entorno-favorable/sentido-de-pertenencia/"
+      categoryLink="/entorno-favorable/"
       title="Comunicación Organizacional y Participación Activa en el Trabajo"
       introduction="La comunicación organizacional efectiva y los canales de participación son pilares del Entorno Organizacional Favorable que evalúa la NOM-035. Una organización donde las personas hablan, son escuchadas y reciben información oportuna es una organización psicosocialmente más sana."
       relatedLinks={relatedLinks}

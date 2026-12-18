@@ -3,9 +3,10 @@ import ExpertCallout from '@/components/ExpertCallout';
 import PoliticaGen from '@/components/tools/PoliticaGen';
 
 export const metadata = {
-  title: 'Generador de Política de Prevención NOM-035 | EquilibrioWork',
+  title: 'Generador de Política de Prevención NOM-035',
   description: 'Genere la estructura básica obligatoria de su Política de Prevención de Riesgos Psicosociales según la NOM-035-STPS-2018. Herramienta gratuita como punto de partida.',
   alternates: { canonical: '/herramientas/generador-politica-prevencion/' },
+  openGraph: { url: '/herramientas/generador-politica-prevencion/' },
 };
 
 export default function PoliticaGenPage() {

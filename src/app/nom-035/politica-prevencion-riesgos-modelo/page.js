@@ -4,9 +4,10 @@ import ExpertCallout from '@/components/ExpertCallout';
 import PoliticaGen from '@/components/tools/PoliticaGen';
 
 export const metadata = {
-  title: 'Política de Prevención de Riesgos Psicosociales NOM-035 | EquilibrioWork',
+  title: 'Política de Prevención de Riesgos Psicosociales NOM-035',
   description: 'Cómo redactar, implementar y difundir una Política de Prevención válida para la NOM-035-STPS-2018: elementos obligatorios, protocolo de implantación y blindaje ante inspecciones.',
   alternates: { canonical: '/nom-035/politica-prevencion-riesgos-modelo/' },
+  openGraph: { url: '/nom-035/politica-prevencion-riesgos-modelo/' },
 };
 
 const relatedLinks = [
@@ -21,7 +22,7 @@ export default function PoliticaPage() {
   return (
     <PillarTemplate
       category="NOM-035-STPS"
-      categoryLink="/nom-035/obligaciones-patronales/"
+      categoryLink="/nom-035/"
       title="Cómo Redactar la Política de Prevención de Riesgos Psicosociales"
       introduction="La Política de Prevención es el primer documento que un inspector buscará. Pero una política genérica descargada de internet no es suficiente. Debe ser coherente con los hallazgos de su propio diagnóstico y conocida por el 100% de su plantilla para tener valor legal."
       tools={<PoliticaGen />}

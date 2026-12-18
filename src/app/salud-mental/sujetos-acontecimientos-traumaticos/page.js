@@ -3,9 +3,10 @@ import PillarTemplate from '@/components/PillarTemplate';
 import ExpertCallout from '@/components/ExpertCallout';
 
 export const metadata = {
-  title: 'Acontecimientos Traumáticos Severos en el Trabajo | EquilibrioWork',
+  title: 'Acontecimientos Traumáticos Severos en el Trabajo',
   description: 'Guía técnica sobre los ATS en la NOM-035: qué son, cuáles son las obligaciones del patrón ante trabajadores sujetos a eventos traumáticos, y cómo aplicar la Guía de Referencia I.',
   alternates: { canonical: '/salud-mental/sujetos-acontecimientos-traumaticos/' },
+  openGraph: { url: '/salud-mental/sujetos-acontecimientos-traumaticos/' },
 };
 
 const relatedLinks = [
@@ -20,7 +21,7 @@ export default function ATSPage() {
   return (
     <PillarTemplate
       category="Salud Mental"
-      categoryLink="/salud-mental/estres-laboral-cronico/"
+      categoryLink="/salud-mental/"
       title="Trabajadores Sujetos a Acontecimientos Traumáticos Severos (ATS)"
       introduction="Los ATS son eventos de alta intensidad emocional que pueden generar secuelas psicológicas graves si no se atienden oportunamente. La NOM-035 hace de su identificación y atención la primera y más universal de las obligaciones patronales, aplicable a todos los centros de trabajo en México sin excepción."
       relatedLinks={relatedLinks}

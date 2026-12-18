@@ -1,5 +1,8 @@
 export const metadata = {
-  title: "Términos de Uso | MFRP MX",
+  title: 'Términos de Uso',
+  description: 'Términos y condiciones de uso de EquilibrioWork: alcance informativo de los contenidos sobre NOM-035-STPS-2018, propiedad intelectual y limitación de responsabilidad.',
+  alternates: { canonical: '/legal/terminos-uso/' },
+  openGraph: { url: 'https://equilibriowork.net/legal/terminos-uso/' },
 };
 
 export default function TerminosPage() {

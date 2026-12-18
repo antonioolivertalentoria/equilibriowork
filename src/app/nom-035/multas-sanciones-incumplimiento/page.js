@@ -3,9 +3,10 @@ import PillarTemplate from '@/components/PillarTemplate';
 import ExpertCallout from '@/components/ExpertCallout';
 
 export const metadata = {
-  title: 'Multas por Incumplimiento de la NOM-035-STPS-2018 | EquilibrioWork',
+  title: 'Multas por Incumplimiento de la NOM-035-STPS-2018',
   description: 'Análisis detallado de las sanciones económicas de la STPS por incumplir la NOM-035: rangos de multas en UMAs, agravantes, riesgo acumulativo y estrategias de mitigación.',
   alternates: { canonical: '/nom-035/multas-sanciones-incumplimiento/' },
+  openGraph: { url: '/nom-035/multas-sanciones-incumplimiento/' },
 };
 
 const relatedLinks = [
@@ -19,7 +20,7 @@ export default function MultasPage() {
   return (
     <PillarTemplate
       category="NOM-035-STPS"
-      categoryLink="/nom-035/obligaciones-patronales/"
+      categoryLink="/nom-035/"
       title="Multas y Sanciones por Incumplimiento de la NOM-035 en México"
       introduction="El incumplimiento de la NOM-035-STPS-2018 representa un riesgo financiero real y creciente. Las multas se calculan en UMAs, se aplican por cada infracción detectada y pueden multiplicarse por el número de trabajadores afectados, haciendo que una sola inspección desfavorable supere fácilmente el millón de pesos."
       relatedLinks={relatedLinks}

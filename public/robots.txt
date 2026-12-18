@@ -1,4 +1,7 @@
 User-agent: *
 Allow: /
 
+Disallow: /*?utm_
+Disallow: /*?fbclid
+
 Sitemap: https://equilibriowork.net/sitemap.xml

@@ -4,6 +4,10 @@ export default function sitemap() {
 
   const routes = [
     '',
+    '/nom-035',
+    '/factores-riesgo',
+    '/entorno-favorable',
+    '/salud-mental',
     '/nom-035/obligaciones-patronales',
     '/nom-035/guias-referencia-oficiales',
     '/nom-035/inspecciones-stps-protocolo',
@@ -48,6 +52,6 @@ export default function sitemap() {
     url: `${baseUrl}${route}/`,
     lastModified: now,
     changeFrequency: route === '' ? 'weekly' : 'monthly',
-    priority: route === '' ? 1 : route.startsWith('/blog') ? 0.6 : 0.8,
+    priority: route === '' ? 1 : route.split('/').length === 2 ? 0.9 : route.startsWith('/blog') ? 0.6 : 0.8,
   }));
 }

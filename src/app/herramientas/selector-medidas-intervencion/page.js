@@ -3,9 +3,10 @@ import ExpertCallout from '@/components/ExpertCallout';
 import MedidasSelector from '@/components/tools/MedidasSelector';
 
 export const metadata = {
-  title: 'Selector de Medidas de Intervención NOM-035 | EquilibrioWork',
+  title: 'Selector de Medidas de Intervención NOM-035',
   description: 'Identifique las acciones de intervención psicosocial más adecuadas según el nivel organizacional. Herramienta basada en la metodología de la NOM-035-STPS-2018.',
   alternates: { canonical: '/herramientas/selector-medidas-intervencion/' },
+  openGraph: { url: '/herramientas/selector-medidas-intervencion/' },
 };
 
 export default function MedidasPage() {

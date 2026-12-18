@@ -1,9 +1,10 @@
 import Link from 'next/link';
 
 export const metadata = {
-  title: 'Blog: Análisis y Recursos sobre NOM-035 y Bienestar Laboral | EquilibrioWork',
+  title: 'Blog: Análisis y Recursos sobre NOM-035 y Bienestar Laboral',
   description: 'Artículos técnicos sobre NOM-035-STPS-2018, bienestar organizacional, riesgos psicosociales y estrategias de gestión de Capital Humano en México.',
   alternates: { canonical: '/blog/' },
+  openGraph: { url: '/blog/' },
 };
 
 const posts = [

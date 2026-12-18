@@ -3,9 +3,10 @@ import ExpertCallout from '@/components/ExpertCallout';
 import RotacionCalc from '@/components/tools/RotacionCalc';
 
 export const metadata = {
-  title: 'Calculadora de Costo de Rotación de Personal | EquilibrioWork',
+  title: 'Calculadora de Costo de Rotación de Personal',
   description: 'Calcule el costo real de perder y reemplazar a un colaborador en su empresa. Herramienta gratuita basada en metodología SHRM adaptada al mercado laboral mexicano.',
   alternates: { canonical: '/herramientas/calculadora-costo-rotacion/' },
+  openGraph: { url: '/herramientas/calculadora-costo-rotacion/' },
 };
 
 export default function RotacionPage() {

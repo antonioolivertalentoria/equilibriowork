@@ -3,9 +3,10 @@ import ExpertCallout from '@/components/ExpertCallout';
 import CargaEvaluator from '@/components/tools/CargaEvaluator';
 
 export const metadata = {
-  title: 'Evaluador de Densidad de Carga de Trabajo | EquilibrioWork',
+  title: 'Evaluador de Densidad de Carga de Trabajo',
   description: 'Calcule el índice de saturación de carga de trabajo en su equipo y detecte si existe riesgo psicosocial por sobrecarga. Herramienta gratuita basada en la metodología NOM-035.',
   alternates: { canonical: '/herramientas/evaluador-carga-trabajo/' },
+  openGraph: { url: '/herramientas/evaluador-carga-trabajo/' },
 };
 
 export default function CargaEvaluatorPage() {

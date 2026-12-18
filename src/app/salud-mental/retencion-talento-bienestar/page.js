@@ -4,9 +4,10 @@ import ExpertCallout from '@/components/ExpertCallout';
 import RotacionCalc from '@/components/tools/RotacionCalc';
 
 export const metadata = {
-  title: 'Retención de Talento mediante Bienestar Organizacional | EquilibrioWork',
+  title: 'Retención de Talento mediante Bienestar Organizacional',
   description: 'Cómo la gestión del bienestar y el cumplimiento de la NOM-035 se convierten en estrategias de retención del talento clave en México. Indicadores, costos de rotación y mejores prácticas.',
   alternates: { canonical: '/salud-mental/retencion-talento-bienestar/' },
+  openGraph: { url: '/salud-mental/retencion-talento-bienestar/' },
 };
 
 const relatedLinks = [
@@ -21,7 +22,7 @@ export default function RetencionPage() {
   return (
     <PillarTemplate
       category="Salud Mental"
-      categoryLink="/salud-mental/estres-laboral-cronico/"
+      categoryLink="/salud-mental/"
       title="Retención de Talento mediante Bienestar Organizacional"
       introduction="La retención del talento ya no puede separarse de la gestión del bienestar. En el mercado laboral mexicano actual, las organizaciones que no cuidan la salud psicosocial de sus equipos no solo incumplen la NOM-035: pierden sistemáticamente a sus mejores colaboradores frente a empresas que sí lo hacen."
       tools={<RotacionCalc />}

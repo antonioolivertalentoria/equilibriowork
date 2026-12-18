@@ -3,9 +3,10 @@ import ExpertCallout from '@/components/ExpertCallout';
 import JornadaCalc from '@/components/tools/JornadaCalc';
 
 export const metadata = {
-  title: 'Evaluador de Cumplimiento de Jornada Laboral LFT | EquilibrioWork',
+  title: 'Evaluador de Cumplimiento de Jornada Laboral LFT',
   description: 'Verifique si las horas ordinarias y extra de su empresa cumplen con los límites de la Ley Federal del Trabajo. Herramienta interactiva gratuita con diagnóstico inmediato.',
   alternates: { canonical: '/herramientas/evaluador-jornada-laboral/' },
+  openGraph: { url: '/herramientas/evaluador-jornada-laboral/' },
 };
 
 export default function JornadaPage() {

@@ -3,9 +3,10 @@ import PillarTemplate from '@/components/PillarTemplate';
 import ExpertCallout from '@/components/ExpertCallout';
 
 export const metadata = {
-  title: 'Síndrome de Burnout: Guía Completa para Empresas en México | EquilibrioWork',
+  title: 'Síndrome de Burnout: Guía Completa para Empresas en México',
   description: 'Qué es el burnout, sus tres dimensiones clínicas, cómo detectarlo en equipos de trabajo, las obligaciones del patrón bajo la NOM-035 y las intervenciones más efectivas.',
   alternates: { canonical: '/salud-mental/burnout-sindrome-agotamiento/' },
+  openGraph: { url: '/salud-mental/burnout-sindrome-agotamiento/' },
 };
 
 const relatedLinks = [
@@ -20,7 +21,7 @@ export default function BurnoutPage() {
   return (
     <PillarTemplate
       category="Salud Mental"
-      categoryLink="/salud-mental/estres-laboral-cronico/"
+      categoryLink="/salud-mental/"
       title="Síndrome de Burnout: Guía Completa para Empresas en México"
       introduction="El burnout es reconocido por la OMS desde 2019 como un fenómeno ocupacional con impacto en la salud. Su presencia en los centros de trabajo mexicanos es una consecuencia directa de los factores de riesgo psicosocial que la NOM-035 obliga a evaluar y controlar. Comprenderlo en profundidad es esencial para cualquier área de Recursos Humanos."
       relatedLinks={relatedLinks}

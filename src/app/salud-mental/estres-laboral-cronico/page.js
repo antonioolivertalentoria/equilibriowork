@@ -3,9 +3,10 @@ import PillarTemplate from '@/components/PillarTemplate';
 import ExpertCallout from '@/components/ExpertCallout';
 
 export const metadata = {
-  title: 'Estrés Laboral Crónico: Causas, Síntomas y Prevención | EquilibrioWork',
+  title: 'Estrés Laboral Crónico: Causas, Síntomas y Prevención',
   description: 'Guía técnica sobre el estrés laboral crónico en México: diferencias con el estrés agudo, impacto en la salud, señales de alarma organizacional y estrategias de intervención NOM-035.',
   alternates: { canonical: '/salud-mental/estres-laboral-cronico/' },
+  openGraph: { url: '/salud-mental/estres-laboral-cronico/' },
 };
 
 const relatedLinks = [
@@ -20,7 +21,7 @@ export default function EstresPage() {
   return (
     <PillarTemplate
       category="Salud Mental"
-      categoryLink="/salud-mental/estres-laboral-cronico/"
+      categoryLink="/salud-mental/"
       title="Estrés Laboral Crónico: Causas, Síntomas y Prevención Organizacional"
       introduction="El estrés laboral crónico es la respuesta fisiopatológica del organismo ante una exposición prolongada a condiciones de trabajo que superan los recursos del individuo. No es una debilidad personal ni un problema de actitud: es una enfermedad de origen ocupacional que la NOM-035 obliga a prevenir."
       relatedLinks={relatedLinks}
