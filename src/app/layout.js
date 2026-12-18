@@ -7,7 +7,7 @@ const GA_ID = 'G-E7R47DWH21';
 
 export const metadata = {
   title: {
-    template: '%s | EquilibrioWork',
+    template: '%s',
     default: 'EquilibrioWork — Bienestar Laboral y NOM-035 en México',
   },
   description:
@@ -57,7 +57,6 @@ const organizationJsonLd = {
   url: 'https://equilibriowork.net',
   description:
     'Portal de autoridad técnica sobre bienestar laboral y NOM-035-STPS-2018 en México.',
-  sameAs: ['https://talentoria.com/nom-035/'],
 };
 
 const websiteJsonLd = {

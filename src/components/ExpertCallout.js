@@ -1,13 +1,14 @@
 import Link from 'next/link';
 
-export default function ExpertCallout({ text, linkText = 'Ver más en Talentoría', variant = 'inline' }) {
-  const href = 'https://talentoria.com/nom-035/';
+// El enlace a Talentoría solo aparece cuando la página pasa href a propósito,
+// para que no haya un enlace repetido en todo el sitio.
+export default function ExpertCallout({ text, linkText = 'Ver más en Talentoría', variant = 'inline', href = null }) {
 
   if (variant === 'banner') {
     return (
       <div className="expert-callout-banner" role="complementary" aria-label="Recurso experto">
         <p>💡 {text}</p>
-        <a href={href} target="_blank" rel="noopener noreferrer">{linkText} →</a>
+        {href && <a href={href} target="_blank" rel="noopener noreferrer">{linkText} →</a>}
       </div>
     );
   }
@@ -17,9 +18,11 @@ export default function ExpertCallout({ text, linkText = 'Ver más en Talentorí
       <span className="expert-callout-icon" aria-hidden="true">✦</span>
       <div className="expert-callout-content">
         <p>{text}</p>
-        <a href={href} target="_blank" rel="noopener noreferrer">
-          {linkText} →
-        </a>
+        {href && (
+          <a href={href} target="_blank" rel="noopener noreferrer">
+            {linkText} →
+          </a>
+        )}
       </div>
     </div>
   );

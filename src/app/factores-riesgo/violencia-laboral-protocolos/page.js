@@ -61,6 +61,7 @@ export default function ViolenciaPage() {
       </blockquote>
 
       <ExpertCallout
+        href="https://talentoria.com/nom-035/"
         text="Según los consultores de Talentoría, la mayoría de los casos de violencia laboral que escalan a demandas ante la Junta de Conciliación y Arbitraje tienen en común un factor: el patrón sabía o debía haber sabido, y no actuó. El protocolo de atención es la diferencia entre responsabilidad y negligencia."
         linkText="Ver el protocolo de atención a denuncias"
       />

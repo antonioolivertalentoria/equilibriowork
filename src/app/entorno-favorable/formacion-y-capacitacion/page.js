@@ -52,6 +52,7 @@ export default function FormacionPage() {
       </blockquote>
 
       <ExpertCallout
+        href="https://talentoria.com/capacitacion-personal/"
         text="Talentoría ha documentado que las empresas con programas de capacitación percibidos como relevantes por sus trabajadores obtienen puntuaciones hasta 40% superiores en el dominio de Formación de la Guía III, con impacto directo sobre el nivel de riesgo global del centro de trabajo."
         linkText="Ver el impacto de la formación en los diagnósticos NOM-035"
       />

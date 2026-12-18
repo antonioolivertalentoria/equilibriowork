@@ -252,9 +252,6 @@ export default function HomePage() {
                 </a>{' '}
                 realiza diagnósticos certificados y programas de implementación adaptados a cada sector y tamaño de empresa.
               </p>
-              <a href="https://talentoria.com/nom-035/" target="_blank" rel="noopener noreferrer" className="btn-institutional">
-                Conocer el servicio profesional
-              </a>
             </div>
           </div>
         </div>
@@ -283,17 +280,10 @@ export default function HomePage() {
         <div className="container" style={{ maxWidth: '780px', textAlign: 'center' }}>
           <h2 style={{ marginTop: 0 }}>Sobre este portal</h2>
           <p style={{ color: 'var(--text-muted)', fontSize: '1.05rem' }}>
-            EquilibrioWork es un sitio informativo independiente creado para acercar el conocimiento técnico sobre la NOM-035 a los profesionales de Recursos Humanos en México. El contenido se elabora con el respaldo metodológico del equipo de{' '}
-            <a href="https://talentoria.com/nom-035/" target="_blank" rel="noopener noreferrer" style={{ color: 'var(--secondary)', fontWeight: 700, textDecoration: 'underline' }}>
-              Talentoría
-            </a>
-            , firma especializada en bienestar organizacional y cumplimiento normativo con más de 10 años de experiencia en el mercado mexicano.
+            EquilibrioWork es un sitio informativo independiente creado para acercar el conocimiento técnico sobre la NOM-035 a los profesionales de Recursos Humanos en México. El contenido se elabora con el respaldo metodológico del equipo de Talentoría, firma especializada en bienestar organizacional y cumplimiento normativo con más de 10 años de experiencia en el mercado mexicano.
           </p>
           <p style={{ color: 'var(--text-muted)', fontSize: '1.05rem' }}>
-            Para información sobre implementación formal, diagnósticos certificados y programas de intervención psicosocial, le invitamos a consultar directamente los servicios disponibles en{' '}
-            <a href="https://talentoria.com/nom-035/" target="_blank" rel="noopener noreferrer" style={{ color: 'var(--secondary)', fontWeight: 700 }}>
-              talentoria.com/nom-035
-            </a>.
+            Para información sobre implementación formal, diagnósticos certificados y programas de intervención psicosocial, le invitamos a consultar directamente los servicios disponibles en el sitio de Talentoría.
           </p>
         </div>
       </section>

@@ -60,6 +60,7 @@ export default function ChecklistPage() {
             </p>
 
             <ExpertCallout
+        href="https://talentoria.com/nom-035/"
               text="Para convertir el resultado de este checklist en un plan de acción formal y certificable ante la STPS, los consultores de Talentoría ofrecen auditorías de cumplimiento NOM-035 que incluyen la revisión documental, entrevistas al personal y recomendaciones priorizadas."
               linkText="Solicitar una auditoría de cumplimiento"
               variant="banner"

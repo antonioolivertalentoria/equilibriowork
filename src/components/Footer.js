@@ -13,10 +13,7 @@ const Footer = () => {
             Portal de referencia técnica sobre la NOM-035-STPS-2018 y la prevención de riesgos psicosociales en México.
           </p>
           <p style={{ fontSize: '0.8rem', opacity: 0.6, marginBottom: 0, color: 'white', maxWidth: 'none' }}>
-            Elaborado con el respaldo técnico de los especialistas de{' '}
-            <a href="https://talentoria.com/nom-035/" target="_blank" rel="noopener noreferrer" style={{ color: 'var(--accent)', textDecoration: 'underline' }}>
-              Talentoría
-            </a>.
+            Elaborado con el respaldo técnico de los especialistas de Talentoría.
           </p>
         </div>
 

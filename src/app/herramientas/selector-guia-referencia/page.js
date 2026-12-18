@@ -58,6 +58,7 @@ export default function GuiaSelectorPage() {
             </table>
 
             <ExpertCallout
+        href="https://talentoria.com/chihuahua/nom-035/"
               text="Para empresas con múltiples centros de trabajo o plantillas que cambian con frecuencia, Talentoría ofrece una revisión de la estrategia de aplicación de guías que asegura el cumplimiento correcto sin duplicar esfuerzos administrativos."
               linkText="Revisar la estrategia de aplicación con Talentoría"
               variant="banner"

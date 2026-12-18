@@ -53,6 +53,7 @@ export default function GuiasPage() {
       </p>
 
       <ExpertCallout
+        href="https://talentoria.com/nom-035/"
         text="Según los especialistas de Talentoría, la identificación de ATS es el punto donde más organizaciones pequeñas fallan en las inspecciones: aplican la guía pero no cuentan con evidencias del proceso de canalización."
         linkText="Conocer el protocolo completo de ATS"
       />

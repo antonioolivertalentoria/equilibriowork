@@ -53,6 +53,7 @@ export default function PoliticaGenPage() {
             </ol>
 
             <ExpertCallout
+        href="https://talentoria.com/nom-035/"
               text="Este generador produce un borrador de punto de partida. Para una política personalizada, coherente con su diagnóstico NOM-035 y blindada para inspecciones, los especialistas de Talentoría ofrecen el diseño completo adaptado al sector y tamaño de su empresa."
               linkText="Solicitar política personalizada con Talentoría"
               variant="banner"

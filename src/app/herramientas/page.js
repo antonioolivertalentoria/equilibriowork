@@ -123,9 +123,6 @@ export default function HerramientasPage() {
             </a>{' '}
             ofrece diagnósticos certificados adaptados al tamaño y sector de su empresa.
           </p>
-          <a href="https://talentoria.com/nom-035/" target="_blank" rel="noopener noreferrer" className="btn btn-primary">
-            Conocer el servicio profesional
-          </a>
         </div>
       </section>
     </div>

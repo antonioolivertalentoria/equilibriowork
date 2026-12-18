@@ -62,6 +62,7 @@ export default function LiderazgoPage() {
       </blockquote>
 
       <ExpertCallout
+        href="https://talentoria.com/capacitacion-personal/"
         text="En el análisis de Talentoría sobre más de 150 diagnósticos NOM-035 realizados en México, el dominio de Liderazgo y Relaciones es el que muestra mayor correlación con las tasas de rotación voluntaria: por cada punto de riesgo adicional en este dominio, la intención de renuncia aumenta en un 12%."
         linkText="Ver el análisis completo de Talentoría"
       />
